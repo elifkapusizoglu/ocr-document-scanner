@@ -1,0 +1,83 @@
+{
+  "source": "samples/test.jpg",
+  "timestamp": "2026-03-12T23:59:19.927333",
+  "detections": [
+    {
+      "text": "YONETiM BiciMLERi",
+      "confidence": 0.8527
+    },
+    {
+      "text": "Lorem ipsum dolor sit amet; consectetur adipiscing elit; Vivamus ut",
+      "confidence": 0.7477
+    },
+    {
+      "text": "interdum turpis. Curabitur quis justo vel diam aliquet vehicula nec quis",
+      "confidence": 0.863
+    },
+    {
+      "text": "purus: Ut leo est; venenatis",
+      "confidence": 0.6279
+    },
+    {
+      "text": "blandit a, vulputate ac ex Nam diam",
+      "confidence": 0.5962
+    },
+    {
+      "text": "libero, vestibulum eget mattis vitae, molestie vitae sem; Nunc tempus",
+      "confidence": 0.6827
+    },
+    {
+      "text": "dapibus faucibus. Proin et tortor sit amet purus blandit sollicitudin ut",
+      "confidence": 0.6793
+    },
+    {
+      "text": "in libero. Vestibulum sed lacus sed velit euismod efficitur. Fusce id",
+      "confidence": 0.7302
+    },
+    {
+      "text": "ipsum at massa porttitor placerat: Nunc fermentum sem nec convallis",
+      "confidence": 0.8143
+    },
+    {
+      "text": "rhoncus. Donec id tempus lorem:",
+      "confidence": 0.6129
+    },
+    {
+      "text": "Nulla suscipit dignissim diam; et egestas sapien efficitur eu.",
+      "confidence": 0.7682
+    },
+    {
+      "text": "Suspendisse vestibulum ex in nisi tincidunt luctus Nam a vestibulum",
+      "confidence": 0.6241
+    },
+    {
+      "text": "Iigula. Nullam vitae feugiat urna. Etiam maximus eros dolor, sed",
+      "confidence": 0.6185
+    },
+    {
+      "text": "commodo augue eleifend sed. Ut gravida lacus ante, sed ornare nisi",
+      "confidence": 0.6719
+    },
+    {
+      "text": "pulvinar sit amet: Vestibulum eu neque placerat; hendrerit leo ac;",
+      "confidence": 0.6263
+    },
+    {
+      "text": "convallis ligula, Class aptent taciti sociosqu ad litora torquent per",
+      "confidence": 0.6769
+    },
+    {
+      "text": "conubia nostra, per inceptos himenaeos Maecenas leo felis, eleifend",
+      "confidence": 0.8187
+    },
+    {
+      "text": "eu purus eget; vehicula condimentum tellus.",
+      "confidence": 0.8149
+    },
+    {
+      "text": "quis",
+      "confidence": 1.0
+    }
+  ],
+  "full_text": "YONETiM BiciMLERi\nLorem ipsum dolor sit amet; consectetur adipiscing elit; Vivamus ut\ninterdum turpis. Curabitur quis justo vel diam aliquet vehicula nec quis\npurus: Ut leo est; venenatis\nblandit a, vulputate ac ex Nam diam\nlibero, vestibulum eget mattis vitae, molestie vitae sem; Nunc tempus\ndapibus faucibus. Proin et tortor sit amet purus blandit sollicitudin ut\nin libero. Vestibulum sed lacus sed velit euismod efficitur. Fusce id\nipsum at massa porttitor placerat: Nunc fermentum sem nec convallis\nrhoncus. Donec id tempus lorem:\nNulla suscipit dignissim diam; et egestas sapien efficitur eu.\nSuspendisse vestibulum ex in nisi tincidunt luctus Nam a vestibulum\nIigula. Nullam vitae feugiat urna. Etiam maximus eros dolor, sed\ncommodo augue eleifend sed. Ut gravida lacus ante, sed ornare nisi\npulvinar sit amet: Vestibulum eu neque placerat; hendrerit leo ac;\nconvallis ligula, Class aptent taciti sociosqu ad litora torquent per\nconubia nostra, per inceptos himenaeos Maecenas leo felis, eleifend\neu purus eget; vehicula condimentum tellus.\nquis"
+}
