@@ -75,18 +75,7 @@ For each processed image, the tool generates:
 - `<filename>_ocr.jpg` — original image with bounding boxes and detected text
 - `<filename>_results.json` — structured JSON with detected text and confidence scores
 
-Example JSON output:
-```json
-{
-  "source": "samples/document.jpg",
-  "timestamp": "2026-03-12T14:00:00",
-  "detections": [
-    { "text": "Invoice #1042", "confidence": 0.9821 },
-    { "text": "Total: $350.00", "confidence": 0.9543 }
-  ],
-  "full_text": "Invoice #1042\nTotal: $350.00"
-}
-```
+
 
 ---
 
@@ -100,6 +89,3 @@ Example JSON output:
 
 ---
 
-## License
-
-MIT License — free to use and modify.
